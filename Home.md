@@ -16,10 +16,10 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-* [Tarn Duong](http://www.mvstat.net/tduong/). 
+* [Tarn Duong](http://www.mvstat.net/tduong/). Data Scientist
 
 * [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1). Lead Data Engineer
 
-* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/).
+* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/). Data Scientist
 
 ## [References](References)
