@@ -3,7 +3,7 @@ Its Big Data Clustering Library (API) gathering clustering algorithms and qualit
 
 # **Team**
 
-* [Gael Beck](http://www.beckgael.fr/). Responsable of C4E package
+* [Gael Beck](http://www.beckgael.fr/). *Responsable of C4E package*.
  Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
