@@ -6,6 +6,8 @@ Its Big Data Clustering Library (API) gathering clustering algorithms and qualit
 * [Gael Beck](http://www.beckgael.fr/). **Responsable of C4E package**.
  Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
+* [Florent Forest] Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
+
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
