@@ -10,6 +10,8 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 
 * [Florent Forest](https://www.linkedin.com/in/florent-forest/) Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
+* [Mohamed Walid ATTAOUI ] Phd student Computer Science Department [ESI](http://www.esi-sba.dz/fr/) 
+
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
