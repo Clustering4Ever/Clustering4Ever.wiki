@@ -20,6 +20,6 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 
 * [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1). Lead Data Engineer
 
-* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/). Data Scientist
+* [Mohammed Ghesmoune](https://www.linkedin.com/in/mohammed-ghesmoune-617b48114/). Data Scientist
 
 ## [References](References)
