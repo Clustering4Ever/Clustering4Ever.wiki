@@ -12,10 +12,10 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 
 * [Mohamed Walid ATTAOUI](http://www.esi-sba.dz/fr/index.php/labri-data-and-software-engineering) Phd student Computer Science Department [ESI](http://www.esi-sba.dz/fr/) 
 
-* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).**Supervisor**
+* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/) (**Supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
-* [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
+* [Hanane Azzag](https://sites.google.com/site/haneneazzag/) (**co-supervisor**)..
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Tarn Duong](http://www.mvstat.net/tduong/). Phd, Data Scientist
