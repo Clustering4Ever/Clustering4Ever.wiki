@@ -24,7 +24,7 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 
 * [Mohammed Ghesmoune](https://www.linkedin.com/in/mohammed-ghesmoune-617b48114/). Phd, Data Scientist
 
-* Interns and contributors: Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques)), M Quan Cao Anh.
+* Interns and contributors: Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques)), M Quan Cao Anh (USTH).
 
 
 ## [References](References)
