@@ -15,7 +15,7 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/) (**Supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
-* [Hanane Azzag](https://sites.google.com/site/haneneazzag/) (**co-supervisor**)..
+* [Hanane Azzag](https://sites.google.com/site/haneneazzag/) (**co-supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Tarn Duong](http://www.mvstat.net/tduong/). Phd, Data Scientist
