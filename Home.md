@@ -1,7 +1,7 @@
 # Welcome to the Clustering4Ever wiki!
 Its Big Data Clustering Library (API) gathering clustering algorithms and quality indexes in Scala and Spark/Scala (our team used Spark/scala since since 2012). http://www.clustering4ever.org
 
-Don't hesitate to ask questions or make recommendations in our [Gitter](https://gitter.im/Clustering4Ever/Lobby). It is also in [SparkPackages](https://spark-packages.org/package/beckgael/Clustering4Ever-mirror).
+Don't hesitate to ask questions or make recommendations in our [Gitter](https://gitter.im/Clustering4Ever/Lobby). C4E is also in [SparkPackages](https://spark-packages.org/package/beckgael/Clustering4Ever-mirror).
 
 # **Team**
 
@@ -10,16 +10,21 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 
 * [Florent Forest](https://www.linkedin.com/in/florent-forest/) Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
+* [Mohamed Walid ATTAOUI](http://www.esi-sba.dz/fr/index.php/labri-data-and-software-engineering) Phd student Computer Science Department [ESI](http://www.esi-sba.dz/fr/) 
+
+* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/) (**Supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
-* [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
+* [Hanane Azzag](https://sites.google.com/site/haneneazzag/) (**co-supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-* [Tarn Duong](http://www.mvstat.net/tduong/). Data Scientist
+* [Tarn Duong](http://www.mvstat.net/tduong/). Phd, Data Scientist
 
-* [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1). Lead Data Engineer
+* [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1). Phd, Lead Data Engineer
 
-* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/). Data Scientist
+* [Mohammed Ghesmoune](https://www.linkedin.com/in/mohammed-ghesmoune-617b48114/). Phd, Data Scientist
+
+* Interns and contributors: Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques)), M Quan Cao Anh (USTH).
+
 
 ## [References](References)
