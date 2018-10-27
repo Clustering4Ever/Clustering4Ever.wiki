@@ -12,7 +12,7 @@
   * Complexity **_O(k.n.t)_**
   * Implementation allowing the choice of the dissimilarity measure.
   * **Warning** -> with another distance than Euclidean, similarity matrix in _O(n<sup>2</sup>)_ of each cluster is computed to find the best prototype, depending on cluster size it can becomes way slower than Euclidean
-* [Tensor bi biclustering](https://papers.nips.cc/paper/6730-tensor-biclustering). 
+* [Tensor biclustering](https://papers.nips.cc/paper/6730-tensor-biclustering). 
   The original code is proposed by Feizi et al. 2017 NIPS 2017 in [matlab](https://github.com/SoheilFeizi/Tensor-Biclustering) 
 ### Binary data
 
