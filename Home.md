@@ -3,6 +3,9 @@ Its Big Data Clustering Library (API) gathering clustering algorithms and qualit
 
 Don't hesitate to ask questions or make recommendations in our [Gitter](https://gitter.im/Clustering4Ever/Lobby). C4E is also in [SparkPackages](https://spark-packages.org/package/beckgael/Clustering4Ever-mirror).
 
+
+This story began in 2012 when our team decide to implements its algorithm in scala and spark. From year to year it happens that it was a good choice thanks to the rapid pace at which Spark increased its notoriety. Our objective is to provide a open source library in order to test and compare a wide range of algorithms focusin on clustering as well as for research purpose than for industrial ones.
+
 # **Team**
 
 * [Gael Beck](http://www.beckgael.fr/). **Responsable of C4E package**.
