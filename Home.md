@@ -24,7 +24,7 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 
 * [Mohammed Ghesmoune](https://www.linkedin.com/in/mohammed-ghesmoune-617b48114/). Phd, Data Scientist
 
-* Interns and contributors: Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques)), M Quan Cao Anh (USTH).
+* Interns and contributors: Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques) intership Master 2), M Quan Cao Anh (USTH, intership L3, Master 1).
 
 
 This story began in 2012 when our team decide to implements its algorithm in scala and spark. From year to year it happens that it was a good choice thanks to the rapid pace at which Spark increased its notoriety. Our objective is to provide a open source library in order to test and compare a wide range of algorithms focusing on clustering as well as for research purpose than for industrial ones.
