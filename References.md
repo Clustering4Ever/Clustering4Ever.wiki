@@ -1,8 +1,9 @@
 # References
 
 ### 2018
-* (Accepted) Florent Forest, Jérôme Lacaille, Mustapha Lebbah, and Hanene Azzag. A Generic and Scalable Pipeline for Large-Scale Analytics of Continuous Operational Aircraft Engine.  IEEE International Conference on Big Data 2018. Dec 10-13 Seattle, WA, USA.
-* (Accepted)  Mohammed Ghesmoune, Mustapha Lebbah, Hanene Azzag, Salima Benbernou,  Tarn Duong, Mourad Ouziri. A Complete Data Science Work-flow For Insurance Field. IEEE International Conference on Big Data 2018. Dec 10-13 Seattle, WA, USA
+* (Accepted) Florent Forest, Jérôme Lacaille, Mustapha Lebbah, and Hanene Azzag. A Generic and Scalable Pipeline for Large-Scale Analytics of Continuous Aircraft Engine Data.  IEEE International Conference on Big Data 2018. Dec 10-13 Seattle, WA, USA.
+* (Accepted) Mohammed Ghesmoune, Mustapha Lebbah, Hanane Azzag, Salima Benbernou, Mourad Ouziri, and Tarn Duong. A Complete Data Science Work-flow For Insurance Field. IEEE International Conference on Big Data 2018. Dec 10-13 Seattle, WA, USA
+* (Accepted) Zaineb Chelly Dagdia, Christine Zarges, Gael Beck, Hanene Azzag, and Mustapha Lebbah. A Distributed Rough Set Theory Algorithm based on Locality Sensitive Hashing for an Efficient Big Data Pre-processing. IEEE International Conference on Big Data 2018. Dec 10-13 Seattle, WA, USA
 * Beck Gaël, Hanane Azzag, Stephanie Bougeard, Ndèye Niang and Mustapha Lebbah. A New Micro-Batch Approach for Partial Least Square Clusterwise Regression. The  3rd INNS Conference on Big Data and Deep Learning (INNS BDDL), April 17 – 19, 2018, Sanur, Bali, Indonesia
 * Gaël Beck, Hanane Azzag, Mustapha Lebbah, Tarn Duong. Mean-shift : Clustering scalable et distribué, pp.415-425. EGC 2018
 * Zaineb Chelly Dagdia, Christine Zarges, Gaël Beck, Mustapha Lebbah. Nouveau Modèle de Sélection de Caractéristiques basé sur la Théorie des Ensembles Approximatifs pour les Données Massives, pp.377-378. EGC 2018. (Poster)
