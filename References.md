@@ -1,6 +1,7 @@
 # References
 
 ### 2018
+* Beck Gaël, Azzag Hanane, Bougeard Stéphanie, Lebbah Mustapha, Niang Ndèye, A New Micro-Batch Approach for Partial Least Square Clusterwise Regression, Procedia Computer Science, Volume 144, 2018, Pages 239-250, https://doi.org/10.1016/j.procs.2018.10.525
 * (Accepted) Florent Forest, Jérôme Lacaille, Mustapha Lebbah, and Hanene Azzag. A Generic and Scalable Pipeline for Large-Scale Analytics of Continuous Aircraft Engine Data.  IEEE International Conference on Big Data 2018. Dec 10-13 Seattle, WA, USA.
 * (Accepted) Mohammed Ghesmoune, Mustapha Lebbah, Hanane Azzag, Salima Benbernou, Mourad Ouziri, and Tarn Duong. A Complete Data Science Work-flow For Insurance Field. IEEE International Conference on Big Data 2018. Dec 10-13 Seattle, WA, USA
 * (Accepted) Zaineb Chelly Dagdia, Christine Zarges, Gael Beck, Hanene Azzag, and Mustapha Lebbah. A Distributed Rough Set Theory Algorithm based on Locality Sensitive Hashing for an Efficient Big Data Pre-processing. IEEE International Conference on Big Data 2018. Dec 10-13 Seattle, WA, USA
