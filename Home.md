@@ -10,7 +10,7 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/) (**co-supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-* [Gael Beck](http://www.beckgael.fr/). **Responsable of C4E package**.
+* [Gaël Beck](http://www.beckgael.fr/). **Responsable of C4E package**.
  Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Florent Forest](https://www.linkedin.com/in/florent-forest/) Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13 
