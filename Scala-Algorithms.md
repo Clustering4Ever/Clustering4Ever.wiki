@@ -39,6 +39,8 @@
 
 <p align="center"><img src ="https://media.giphy.com/media/2viYwU7kHW8uNmmKvd/giphy.gif" /></p>
 
+* Rough Set Features Selection
+
 ## [Quality Indexes](Documentation/doc/QualityIndexes.md)
 
 ### External indexes
