@@ -1,5 +1,5 @@
 # Welcome to the C4E wiki!
-Its Big Data Clustering Library (API) gathering clustering algorithms and quality indexes in Scala and Spark/Scala (our team used Spark/scala since since 2012). http://www.clustering4ever.org
+Its Big Data Clustering Library (API) gathering clustering algorithms and quality indexes in Scala and Spark/Scala (our team used Spark/scala since since 2012). 
 
 Don't hesitate to ask questions or make recommendations in our [Gitter](https://gitter.im/Clustering4Ever/Lobby). C4E is also in [SparkPackages](https://spark-packages.org/package/beckgael/Clustering4Ever-mirror).
 
