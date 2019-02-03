@@ -30,6 +30,6 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 * [Zaineb Chelly Dagdia](https://sites.google.com/site/zeinebchelly/home), Marie Sklodowska Curie Research Fellow. Collaboration to integrate the Rough Set Features selection.
 
 
-This story began in 2012 when our team decide to implements its algorithm in scala and spark. From year to year it happens that it was a good choice thanks to the rapid pace at which Spark increased its notoriety. Our objective is to provide a open source library in order to test and compare a wide range of algorithms focusing on clustering as well as for research purpose than for industrial ones.
+This story began in 2012 when our team decide to implements its algorithm in scala and spark (with Tugdual Sarazin). From year to year it happens that it was a good choice thanks to the rapid pace at which Spark increased its notoriety. Our objective is to provide a open source library in order to test and compare a wide range of algorithms focusing on clustering as well as for research purpose than for industrial ones.
 
 ## [References](References)
