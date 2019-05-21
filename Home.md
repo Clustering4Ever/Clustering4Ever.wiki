@@ -3,7 +3,7 @@ It is a Big Data Clustering Library [API](https://github.com/Clustering4Ever/Clu
 
 Don't hesitate to ask questions or make recommendations in our [Gitter](https://gitter.im/Clustering4Ever/Lobby). C4E is also in [SparkPackages](https://spark-packages.org/package/beckgael/Clustering4Ever-mirror).
 
-# **Team**
+# ** Contributos team**
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/) (**Supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
