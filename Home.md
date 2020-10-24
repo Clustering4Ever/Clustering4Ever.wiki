@@ -3,22 +3,27 @@ It is a Big Data Clustering Library [API](https://github.com/Clustering4Ever/Clu
 
 Don't hesitate to ask questions or make recommendations in our [Gitter](https://gitter.im/Clustering4Ever/Lobby). C4E is also in [SparkPackages](https://spark-packages.org/package/beckgael/Clustering4Ever-mirror).
 
-# **Contributos team**
+# **Contributors team**
+
+* [Gaël Beck](http://www.beckgael.fr/). **C4E maintainer**.
+ PhD in Computer Science from Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
+
+* [Waris Radji](https://warisradji.com/)
+
+* [Mohamed Walid ATTAOUI](http://www.esi-sba.dz/fr/index.php/labri-data-and-software-engineering) Phd student Computer Science Department [ESI](http://www.esi-sba.dz/fr/) and Paris 13 University 
+
+* Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques) intership Master 2).
+
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/) (**Supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/) (**co-supervisor**).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-* [Gaël Beck](http://www.beckgael.fr/). **Responsable of C4E package**.
- Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
-
 * [Anthony Coutant](https://www.linkedin.com/in/anthonycoutant/). Chercheur-Consultant pour Renault.
  Phd Computer Science,  Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Florent Forest](https://www.linkedin.com/in/florent-forest/) Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13 
-
-* [Mohamed Walid ATTAOUI](http://www.esi-sba.dz/fr/index.php/labri-data-and-software-engineering) Phd student Computer Science Department [ESI](http://www.esi-sba.dz/fr/) and Paris 13 University 
 
 * [Tarn Duong](http://www.mvstat.net/tduong/). Phd, Lead Data Scientist
 
@@ -27,8 +32,6 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 * [Mohammed Ghesmoune](https://www.linkedin.com/in/mohammed-ghesmoune-617b48114/). Phd, Data Scientist
 
 * M Quan Cao Anh (USTH, intership L3, Master 1). 
-
-* Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques) intership Master 2).
 
 * [Zaineb Chelly Dagdia](https://sites.google.com/site/zeinebchelly/home), Marie Sklodowska Curie Research Fellow. Collaboration to integrate the Rough Set Features selection.
 
