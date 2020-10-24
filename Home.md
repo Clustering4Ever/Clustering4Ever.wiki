@@ -14,10 +14,10 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 
 * Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques) intership Master 2).
 
-* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/) (**Supervisor**).
+* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
-* [Hanane Azzag](https://sites.google.com/site/haneneazzag/) (**co-supervisor**).
+* [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Anthony Coutant](https://www.linkedin.com/in/anthonycoutant/). Chercheur-Consultant pour Renault.
