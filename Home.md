@@ -9,6 +9,7 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
  PhD in Computer Science from Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Waris Radji](https://warisradji.com/)
+ Machine Learning 🤖 & Scala ♦️ Enthusiast - Blogger 📝 - Road to PhD 👨‍🎓 - Engineering Student at ENSEIRB
 
 * [Mohamed Walid ATTAOUI](http://www.esi-sba.dz/fr/index.php/labri-data-and-software-engineering) Phd student Computer Science Department [ESI](http://www.esi-sba.dz/fr/) and Paris 13 University 
 
@@ -20,7 +21,7 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-* [Anthony Coutant](https://www.linkedin.com/in/anthonycoutant/). Chercheur-Consultant pour Renault.
+* [Anthony Coutant](https://www.linkedin.com/in/anthonycoutant/).
  Phd Computer Science,  Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Florent Forest](https://www.linkedin.com/in/florent-forest/) Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13 
@@ -36,6 +37,6 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 * [Zaineb Chelly Dagdia](https://sites.google.com/site/zeinebchelly/home), Marie Sklodowska Curie Research Fellow. Collaboration to integrate the Rough Set Features selection.
 
 
-This story began in 2012 when our team decide to implements its algorithm in scala and spark (with Tugdual Sarazin). From year to year it happens that it was a good choice thanks to the rapid pace at which Spark increased its notoriety. Our objective is to provide a open source library in order to test and compare a wide range of algorithms focusing on clustering as well as for research purpose than for industrial ones.
+This story began in 2012 when our team decide to implements its algorithms in Scala and Spark (from Tugdual Sarazin initiative). From year to year it happens that it was a good choice thanks to the rapid pace at which Spark increased its notoriety. Our objective is to provide a open source library in order to test and compare a wide range of algorithms focusing on clustering as well as for research purpose than for industrial ones.
 
 ## [References](References)
