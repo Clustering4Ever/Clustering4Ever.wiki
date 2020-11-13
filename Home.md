@@ -6,25 +6,27 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 # **Contributors team**
 
 * [Gaël Beck](http://www.beckgael.fr/). **C4E maintainer**.
- PhD in Computer Science from Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
+ PhD in Computer Science from Department (LIPN, CNRS(UMR 7030)) of Sorbonne Paris Nord University
 
 * [Waris Radji](https://warisradji.com/)
  Machine Learning 🤖 & Scala ♦️ Enthusiast - Blogger 📝 - Road to PhD 👨‍🎓 - Engineering Student at ENSEIRB
 
-* [Mohamed Walid ATTAOUI](http://www.esi-sba.dz/fr/index.php/labri-data-and-software-engineering) Phd student Computer Science Department [ESI](http://www.esi-sba.dz/fr/) and Paris 13 University 
+* [Mohamed Walid ATTAOUI](http://www.esi-sba.dz/fr/index.php/labri-data-and-software-engineering) Phd student Computer Science Department [ESI](http://www.esi-sba.dz/fr/) and Sorbonne Paris Nord University
 
 * Dina Faneva ANDRIANTSIORY (AIMS-Sénégal (Institut africain des sciences mathématiques) intership Master 2).
 
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
- Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
+ Computer Science Department (LIPN, CNRS(UMR 7030)) of the Sorbonne Paris Nord University,
 
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
- Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
+ Computer Science Department (LIPN, CNRS(UMR 7030)) of Sorbonne Paris Nord University
 
 * [Anthony Coutant](https://www.linkedin.com/in/anthonycoutant/).
- Phd Computer Science,  Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
+ Phd Computer Science,  Department (LIPN, CNRS(UMR 7030)) of Sorbonne Paris Nord University
 
-* [Florent Forest](https://www.linkedin.com/in/florent-forest/) Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13 
+* [Florent Forest](https://www.linkedin.com/in/florent-forest/) Phd student Computer Science Department (SAFRAN, LIPN, CNRS(UMR 7030)) of the University of Paris 13 
+
+* [Etienne Goffinet](https://etiennegoffi.net/) Phd student Computer Science Department (RENAULT, LIPN, CNRS(UMR 7030)) Sorbonne Paris Nord University
 
 * [Tarn Duong](http://www.mvstat.net/tduong/). Phd, Lead Data Scientist
 
