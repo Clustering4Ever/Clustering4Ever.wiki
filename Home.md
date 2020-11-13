@@ -8,7 +8,7 @@ Don't hesitate to ask questions or make recommendations in our [Gitter](https://
 * [Gaël Beck](http://www.beckgael.fr/). **C4E maintainer**.
  PhD in Computer Science from Department (LIPN, CNRS(UMR 7030)) of Sorbonne Paris Nord University
 
-* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/). **PI**
+* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/). **PI**.
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the Sorbonne Paris Nord University,
 
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
